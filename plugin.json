@@ -1,0 +1,40 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "speech-is-cheap",
+  "version": "1.0.0",
+  "description": "Transcribe prerecorded audio and video up to 24 hours across 100 languages, identify speakers, generate SRT/VTT subtitles, and pinpoint passages with word-level timestamps.",
+  "author": {
+    "name": "Speech is Cheap",
+    "email": "support@speechischeap.com",
+    "url": "https://speechischeap.com/"
+  },
+  "homepage": "https://docs.speechischeap.com/mcp/hermes/",
+  "repository": "https://github.com/speechischeap/mcp-plugin",
+  "license": "MIT",
+  "keywords": [
+    "transcription",
+    "speech-to-text",
+    "audio",
+    "video",
+    "subtitles",
+    "diarization",
+    "mcp"
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "config_schema": {
+        "api_key": {
+          "type": "secret",
+          "env": "SIC_API_KEY",
+          "label": "Speech is Cheap API key",
+          "required": true
+        }
+      },
+      "servers": {
+        "speech-is-cheap": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "speech-is-cheap": {
+      "type": "streamable-http",
+      "url": "https://mcp.speechischeap.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${SIC_API_KEY}"
+      }
+    }
+  }
+}
