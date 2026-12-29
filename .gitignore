@@ -1,0 +1,10 @@
+# AI
+ai-refs/
+
+# environment variables
+.dev.vars
+.env
+.env.production
+
+# macOS-specific files
+.DS_Store
